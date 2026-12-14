@@ -1,0 +1,9 @@
+{
+  "name": "Ceylon Legacy POS",
+  "short_name": "Legacy POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f3ef",
+  "theme_color": "#101010",
+  "description": "Offline-capable retail billing and inventory for Ceylon Legacy"
+}
