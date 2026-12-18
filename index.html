@@ -30,6 +30,27 @@ table{width:100%;border-collapse:collapse}th{text-align:left;color:#888;font-siz
 @media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{padding:10px 12px;position:sticky;top:0;z-index:8;gap:8px}.brand{padding:6px 8px;border:0}.brand-mark{font-size:17px}.brand small{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px 11px;font-size:12px}.sidebar-foot{display:none}.topbar{height:54px;padding:0 16px}.content{padding:17px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.bill-layout{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.page-head h1{font-size:24px}.product-grid{grid-template-columns:1fr 1fr;gap:8px}.product-card{padding:10px}.product-card .price{font-size:14px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:20px}.content{padding:13px}.form-grid{grid-template-columns:1fr}.top-right .user-label{display:none}}
 @media print{body *{visibility:hidden!important}#printArea,#printArea *{visibility:visible!important}#printArea{position:absolute;left:0;top:0;width:100%;padding:10px}.no-print{display:none!important}}
+
+/* CEYLON LEGACY - 80mm Thermal Receipt */
+@page {
+  size: 80mm auto;
+  margin: 0;
+}
+
+@media print {
+  #printArea .receipt {
+    width: 72mm !important;
+    max-width: 72mm !important;
+    margin: 0 auto !important;
+    padding: 3mm !important;
+    box-sizing: border-box !important;
+    font-size: 11px !important;
+  }
+
+  #printArea .receipt h2 {
+    font-size: 17px !important;
+  }
+}
 </style>
 </head>
 <body>
